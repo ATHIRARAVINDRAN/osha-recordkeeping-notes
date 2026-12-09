@@ -7,15 +7,17 @@ Static reference site for GitHub Pages. Open [the overview](index.html) to read 
 - [OSHA recordkeeping forms](index.html)
 - [OSHA recordkeeping deadlines](deadlines.html)
 - [Who must file injury and illness data?](who-must-file.html)
+- [Which cases go on the OSHA 300 Log?](recordable-cases.html)
 
 ## Outbound links
 
 Every external destination linked from the reference pages, checked 9 December 2026.
 
-- [form and case-entry rules in 29 CFR 1904.29](https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.29) (Overview)
+- [form and case-entry rules in 29 CFR 1904.29](https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.29) (Overview, Recordable cases)
 - [annual summary requirements in 29 CFR 1904.32](https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.32) (Overview, Deadlines)
 - [OSHA’s blank forms and instructions](https://www.osha.gov/recordkeeping/forms) (Overview)
 - [300log recordkeeping software](https://300log.com/) (Overview)
+- [OSHA300log.app electronic log](https://osha300log.app/) (Overview)
 - [29 CFR 1904.41(a), (c)](https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.41) (Deadlines, Who must file)
 - [29 CFR 1904.33(a), (b)](https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.33) (Deadlines)
 - [OSHA’s Injury Tracking Application](https://www.osha.gov/injuryreporting/) (Deadlines)
@@ -28,3 +30,5 @@ Every external destination linked from the reference pages, checked 9 December 2
 - [Appendix A to Subpart B, the partial exemption list](https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904SubpartBAppA) (Who must file)
 - [29 CFR 1904.2 on industry classifications](https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.2) (Who must file)
 - [OSHA’s ITA Coverage Application](https://www.osha.gov/itareportapp) (Who must file)
+- [Read OSHA’s recording decision in § 1904.4](https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.4) (Recordable cases)
+- [Read the full criteria and first-aid list in § 1904.7](https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.7) (Recordable cases)
